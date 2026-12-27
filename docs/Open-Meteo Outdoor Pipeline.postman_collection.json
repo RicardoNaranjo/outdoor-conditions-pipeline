@@ -1,0 +1,60 @@
+{
+  "info": {
+    "_postman_id": "fc439c00-0d4c-4d6c-8150-c418d9ce7f04",
+    "name": "Open-Meteo Outdoor Pipeline",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "14728896"
+  },
+  "item": [
+    {
+      "name": "Weather forecast",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{Base URL}}/v1/forecast?latitude=48.1033&longitude=20.7781&hourly=temperature_2m,precipitation_probability,wind_speed_10m&models=chmi_aladin_seamless&forecast_days=3&timezone=Europe/Budapest",
+          "host": [
+            "{{Base URL}}"
+          ],
+          "path": [
+            "v1",
+            "forecast"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "48.1033"
+            },
+            {
+              "key": "longitude",
+              "value": "20.7781"
+            },
+            {
+              "key": "hourly",
+              "value": "temperature_2m,precipitation_probability,wind_speed_10m"
+            },
+            {
+              "key": "models",
+              "value": "chmi_aladin_seamless"
+            },
+            {
+              "key": "forecast_days",
+              "value": "3"
+            },
+            {
+              "key": "timezone",
+              "value": "Europe/Budapest"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "Base URL",
+      "value": ""
+    }
+  ]
+}
