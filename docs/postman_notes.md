@@ -24,10 +24,7 @@ Before building the Python extraction script, the Open-Meteo Weather Forecast AP
 * `precipitation_probability`: Chance of precipitation (`%`)
 * `wind_speed_10m`: Sustained wind speed at 10 meters above ground (`km/h`)
 
-## Postman Verification & Checks
-* **Happy Path (`200 OK`):** Confirmed JSON response returns `timezone: "Europe/Budapest"`, `hourly_units`, and parallel arrays inside `hourly`.
-* **Array Alignment:** Automated post-response script (`Scripts` tab) verified HTTP `200`, timezone match, and equal lengths (`72` items for 3 days) across `time`, `temperature_2m`, `precipitation_probability`, and `wind_speed_10m`.
-* **Edge Cases Noted:**
-  * Missing `latitude`/`longitude` (e.g., unchecked params) returns `400 Bad Request`.
-  * Out-of-range `forecast_days` (e.g., `999`) returns `400 Bad Request` with `"error": true`.
-  * Parameter names are case-sensitive (`Hourly` is ignored instead of matching `hourly`).
+## Postman Verification
+* **Confirmed:** `GET {{Base URL}}/v1/forecast` with Miskolc coordinates (`48.1033`, `20.7781`), `hourly=temperature_2m,precipitation_probability,wind_speed_10m`, `models=chmi_aladin_seamless`, `forecast_days=3`, and `timezone=Europe/Budapest` returned `200 OK` with `hourly_units` and `hourly` arrays.
+* **In Progress:** Post-response assertions in the **Scripts** tab (status `200`, timezone match, hourly array length alignment).
+* **In Progress:** Negative/edge-case checks (missing coordinates, out-of-range `forecast_days`, parameter casing) and recording observed status codes/error bodies.
