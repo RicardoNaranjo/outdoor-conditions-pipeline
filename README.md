@@ -16,7 +16,7 @@ Welcome to my **Outdoor Conditions Pipeline** repository! This space documents t
 | :--- | :--- | :--- |
 | **Phase 1: API Exploration & Setup** | Open-Meteo endpoint tested in Postman, project folders (`config/`, `data/`, `src/`, `sql/`), and local `venv` | ✅ Done |
 | **Phase 2: Extract & Transform (Python)** | `extract.py` (raw JSON backup) and `transform.py` (flattening hourly arrays + `bike_score`/`hike_score` rules) | ⏳ In Progress |
-| **Phase 3: SQLite Load & Checks (SQL)** | `load_sqlite.py` with composite `PRIMARY KEY` for idempotent runs, plus `sql/best_windows.sql` | ⏳ In Progress |
+| **Phase 3: SQLite Load & Checks (SQL)** | `load_sqlite.py` with composite `PRIMARY KEY` for idempotent runs, plus `sql/best_windows.sql` | 🛑 Pending |
 | **Phase 4: Docs, Decisions & Visuals** | Expanding `docs/decisions.md`, adding verification notes, and exporting sample outputs/screenshots | 🛑 Pending |
 
 ---
