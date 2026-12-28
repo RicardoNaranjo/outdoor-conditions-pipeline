@@ -9,6 +9,7 @@ New-Item -Path .\learning_log.md -ItemType File -Force
 
 ### What I tested:
 Created de collection in postman for a GET request.
+Package installed: requests (HTTP client library so Python can call Open-Meteo like Postman).
 
 ### Key takeaway:
 
