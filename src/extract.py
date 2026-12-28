@@ -18,6 +18,7 @@ DEFAULT_HOURLY_VARIABLES = [
 
 
 def load_locations(locations_path: Path = LOCATIONS_PATH) -> list[dict]:
+    """Function locations"""
     with locations_path.open("r", encoding="utf-8") as f:
         data = json.load(f)
 
