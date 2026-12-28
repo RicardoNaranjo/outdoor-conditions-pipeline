@@ -57,3 +57,16 @@ def fetch_location_forecast(
 
     logger.info("Fetched %d hourly records for %s", len(payload["hourly"]["time"]), name)
     return payload
+if __name__ == "__main__":
+    raw_dir = BASE_DIR / "data" / "raw"
+    raw_dir.mkdir(parents=True, exist_ok=True)
+
+    for location in load_locations():
+        payload = fetch_location_forecast(location)
+        filename = location["name"].lower().replace(" ", "_") + "_forecast.json"
+        output_path = raw_dir / filename
+        output_path.write_text(
+            json.dumps(payload, indent=2),
+            encoding="utf-8",
+        )
+        print(f"Saved {output_path}")
