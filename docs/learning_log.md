@@ -1,15 +1,29 @@
 # Learning Log
 
 ## PowerShell
-### Creating new files
+### What I tested:
 ```powershell
 New-Item -Path .\learning_log.md -ItemType File -Force
 
 ## Postman
-### create collection and tests
+
+### What I tested:
+Created de collection in postman for a GET request.
+
+### Key takeaway:
+
+### fix:
 
 ## Python
-### code about...
+### What I wrote:
 
-## SQLLite
-### query
+### Key takeaway:
+
+### fix:
+
+### SQL
+### What I queried:
+
+### Key takeaway:
+
+### fix:
