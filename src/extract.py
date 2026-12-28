@@ -35,6 +35,7 @@ def fetch_location_forecast(
     hourly_variables: list[str] | None = None,
     timeout: int = 15,
 ) -> dict:
+    """Fetch the two-day hourly forecast for a location from Open-Meteo."""
     variables = hourly_variables or DEFAULT_HOURLY_VARIABLES
     name = location["name"]
 
